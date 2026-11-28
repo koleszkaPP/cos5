@@ -26,3 +26,4 @@ if (isHero) {
     avatar.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPliLla_CHv2UUzbOJJEP6njjBJp0_SBLiimSmaJd5Jw&s=10";
 }
 });
+    
